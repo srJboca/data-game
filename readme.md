@@ -34,9 +34,9 @@ El juego requiere equipos de 4 personas con comunicación restringida (Top-Down)
 | Archivo / Carpeta | Descripción |
 | :--- | :--- |
 | `generador_datos.py` | Script generador de los 40,000 registros "sucios" y crípticos. |
-| `limpieza_datos_estricta.py` | ETL del Game Master. Se ejecuta si un equipo compra "Calidad de Datos". |
-| `catalogo_de_datos.md` | Diccionario de datos para traducir los sistemas legacy. (Se vende en el juego). |
-| `Canvases/` | Formatos de comunicación (Directriz, Contrato de Datos, Backlog, Escalada). |
+| `Tools/limpieza_datos_estricta.py` | ETL del Game Master. Se ejecuta si un equipo compra "Calidad de Datos". |
+| `Tools/catalogo_de_datos.md` | Diccionario de datos para traducir los sistemas legacy. (Se vende en el juego). |
+| `Canvas/` | Formatos de comunicación (Directriz, Contrato de Datos, Backlog, Escalada). |
 | `Data_Cruda/` | Archivos CSV iniciales (`KDW_LN_MASTER.csv`, `SF_ACC_NOTES.csv`). |
 
 ---
